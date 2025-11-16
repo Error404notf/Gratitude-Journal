@@ -1,0 +1,32 @@
+html, body{
+  margin: 0;
+  padding: 0;
+}
+body{
+  padding: 0 20px; 
+}
+
+/** Entry **/
+.Entry{
+  border: 1px solid blue;
+  padding: 12px 20px 11px;
+  margin-bottom: 17px;
+  border-radius: 3px;
+}
+.Entry__Title{
+  margin: 0;
+}
+
+/** Button **/
+.formInput,
+.formButton {
+  width: 100%;
+  box-sizing: border-box;
+  margin-bottom: 10px;
+}
+.formButton{
+  margin-bottom: 20px;
+}
+.Form__error {
+  color: red;
+}
